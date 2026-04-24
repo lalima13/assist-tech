@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFix - Assistência Técnica em Celulares</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Glows -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <div class="logo-icon">📱</div>
+                TechFix
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio" class="active">Início</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#diagnostico">Diagnóstico</a></li>
+                <li><a href="#precos">Preços</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#contato" class="nav-cta">Contato</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="pulse-dot"></span>
+                    Assistência técnica especializada
+                </div>
+                <h1>Seu celular em <span>boas mãos</span> com quem entende</h1>
+                <p>Reparos rápidos, peças originais e garantia em todos os serviços. Use nosso diagnóstico inteligente e descubra o problema do seu aparelho em segundos.</p>
+                <div class="hero-buttons">
+                    <a href="#diagnostico" class="btn btn-primary">🔍 Diagnóstico Grátis</a>
+                    <a href="#contato" class="btn btn-secondary">💬 Fale Conosco</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>15K+</h3>
+                        <p>Aparelhos reparados</p>
+                    </div>
+                    <div class="stat">
+                        <h3>98%</h3>
+                        <p>Clientes satisfeitos</p>
+                    </div>
+                    <div class="stat">
+                        <h3>90min</h3>
+                        <p>Tempo médio</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="phone-mockup">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="repair-icon">🔧</div>
+                        <div class="repair-text">Reparando seu dispositivo...</div>
+                        <div class="progress-bar">
+                            <div class="fill"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-card card-1">
+                    <div class="fc-icon green">✅</div>
+                    <div class="fc-text">
+                        <h4>Reparo Concluído</h4>
+                        <p>Tela iPhone 14 Pro</p>
+                    </div>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="fc-icon purple">⚡</div>
+                    <div class="fc-text">
+                        <h4>Entrega Expressa</h4>
+                        <p>Em até 1 hora</p>
+                    </div>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="fc-icon orange">🛡️</div>
+                    <div class="fc-text">
+                        <h4>Garantia 6 meses</h4>
+                        <p>Em todos os serviços</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="servicos">
+        <div class="container">
+            <div class="text-center">
+                <div class="section-tag">⚡ Nossos Serviços</div>
+                <h2 class="section-title">Soluções completas para <span>seu celular</span></h2>
+                <p class="section-subtitle center">Oferecemos todos os tipos de reparo com peças de alta qualidade e técnicos especializados.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon">📱</div>
+                    <h3>Troca de Tela</h3>
+                    <p>Substituição de tela com display original ou premium. Qualidade garantida e cores vibrantes.</p>
+                    <div class="service-price">
+                        <div class="price">R$ 149 <small>a partir de</small></div>
+                    </div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">🔋</div>
+                    <h3>Troca de Bateria</h3>
+                    <p>Bateria nova para seu celular voltar a durar o dia todo. Baterias originais e certificadas.</p>
+                    <div class="service-price">
+                        <div class="price">R$ 89 <small>a partir de</small></div>
+                    </div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">💧</div>
+                    <h3>Dano por Líquido</h3>
+                    <p>Recuperação de aparelhos que caíram na água. Limpeza química e recuperação de componentes.</p>
+                    <div class="service-price">
+                        <div class="price">R$ 120 <small>a partir de</small></div>
+                    </div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">🔌</div>
+                    <h3>Conector de Carga</h3>
+                    <p>Reparo ou substituição do conector de carga. Seu celular volta a carregar normalmente.</p>
+                    <div class="service-price">
+                        <div class="price">R$ 79 <small>a partir de</small></div>
+                    </div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">📷</div>
+                    <h3>Câmera</h3>
+                    <p>Reparo na câmera frontal ou traseira. Fotos nítidas e vídeos em alta qualidade novamente.</p>
+                    <div class="service-price">
+                        <div class="price">R$ 99 <small>a partir de</small></div>
+                    </div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Software / Sistema</h3>
+                    <p>Atualização, formatação, remoção de vírus e otimização do sistema operacional.</p>
+                    <div class="service-price">
+                        <div class="price">R$ 59 <small>a partir de</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diagnóstico Inteligente -->
+    <section class="diagnostico" id="diagnostico">
+        <div class="container">
+            <div class="text-center">
+                <div class="section-tag">🔍 Funcionalidade Exclusiva</div>
+                <h2 class="section-title">Diagnóstico <span>Inteligente</span></h2>
+                <p class="section-subtitle center">Selecione os sintomas do seu aparelho e receba um diagnóstico instantâneo com estimativa de preço e tempo de reparo.</p>
+            </div>
+
+            <div class="diag-wrapper">
+                <div class="diag-header">
+                    <h2>🤖 Assistente de <span>Diagnóstico</span></h2>
+                    <p>Responda 3 perguntas rápidas e descubra o problema do seu celular</p>
+                </div>
+                <div class="diag-body">
+                    <div class="diag-steps">
+                        <div class="diag-step-indicator">
+                            <div class="step-dot active" id="stepDot1">1</div>
+                        </div>
+                        <div class="step-line" id="stepLine1"></div>
+                        <div class="diag-step-indicator">
+                            <div class="step-dot" id="stepDot2">2</div>
+                        </div>
+                        <div class="step-line" id="stepLine2"></div>
+                        <div class="diag-step-indicator">
+                            <div class="step-dot" id="stepDot3">3</div>
+                        </div>
+                    </div>
+
+                    <!-- Step 1: Marca -->
+                    <div class="diag-step-content active" id="step1">
+                        <h3>Qual a marca do seu celular?</h3>
+                        <p>Selecione a marca para um diagnóstico mais preciso</p>
+                        <div class="brand-grid" id="brandGrid">
+                            <div class="brand-option" data-brand="apple" onclick="selectBrand(this)">
+                                <div class="brand-icon">🍎</div>
+                                <div class="brand-name">Apple</div>
+                            </div>
+                            <div class="brand-option" data-brand="samsung" onclick="selectBrand(this)">
+                                <div class="brand-icon">🌌</div>
+                                <div class="brand-name">Samsung</div>
+                            </div>
+                            <div class="brand-option" data-brand="xiaomi" onclick="selectBrand(this)">
+                                <div class="brand-icon">🟠</div>
+                                <div class="brand-name">Xiaomi</div>
+                            </div>
+                            <div class="brand-option" data-brand="motorola" onclick="selectBrand(this)">
+                                <div class="brand-icon">🔵</div>
+                                <div class="brand-name">Motorola</div>
+                            </div>
+                            <div class="brand-option" data-brand="lg" onclick="selectBrand(this)">
+                                <div class="brand-icon">🔴</div>
+                                <div class="brand-name">LG</div>
+                            </div>
+                            <div class="brand-option" data-brand="outro" onclick="selectBrand(this)">
+                                <div class="brand-icon">📱</div>
+                                <div class="brand-name">Outro</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Sintomas -->
+                    <div class="diag-step-content" id="step2">
+                        <h3>Quais problemas você percebe?</h3>
+                        <p>Selecione todos os sintomas que se aplicam</p>
+                        <div class="symptom-grid" id="symptomGrid">
+                            <div class="symptom-option" data-symptom="tela-quebrada" onclick="toggleSymptom(this)">
+                                <div class="symptom-check"></div>
+                                <div class="symptom-icon">💥</div>
+                                <div class="symptom-text">
+                                    <h4>Tela quebrada/trincada</h4>
+                                    <p>Vidro ou display danificado</p>
+                                </div>
+                            </div>
+                            <div class="symptom-option" data-symptom="tela-preta" onclick="toggleSymptom(this)">
+                                <div class="symptom-check"></div>
+                                <div class="symptom-icon">⬛</div>
+                                <div class="symptom-text">
+                                    <h4>Tela preta / não liga</h4>
+                                    <p>Não dá sinal de vida</p>
+                                </div>
+                            </div>
+                            <div class="symptom-option" data-symptom="bateria" onclick="toggleSymptom(this)">
+                                <div class="symptom-check"></div>
+                                <div class="symptom-icon">🪫</div>
+                                <div class="symptom-text">
+                                    <h4>Bateria descarregando rápido</h4>
+                                    <p>Incha ou não segura carga</p>
+                                </div>
+                            </div>
+                            <div class="symptom-option" data-symptom="carga" onclick="toggleSymptom(this)">
+                                <div class="symptom-check"></div>
+                                <div class="symptom-icon">🔌</div>
+                                <div class="symptom-text">
+                                    <h4>Não carrega</h4>
+                                    <p>Conector com defeito</p>
+                                </div>
+                            </div>
+                            <div class="symptom-option" data-symptom="agua" onclick="toggleSymptom(this)">
+                                <div class="symptom-check"></div>
+                                <div class="symptom-icon">💧</div>
+                                <div class="symptom-text">
+                                    <h4>Caiu na água</h4>
+                                    <p>Dano por líquido</p>
+                                </div>
+                            </div>
+                            <div class="symptom-option" data-symptom="camera" onclick="toggleSymptom(this)">
+                                <div class="symptom-check"></div>
+                                <div class="symptom-icon">📷</div>
+                                <div class="symptom-text">
+                                    <h4>Câmera com defeito</h4>
+                                    <p>Imagem borrada ou preta</p>
+                                </div>
+                            </div>
+                            <div class="symptom-option" data-symptom="som" onclick="toggleSymptom(this)">
+                                <div class="symptom-check"></div>
+                                <div class="symptom-icon">🔊</div>
+                                <div class="symptom-text">
+                                    <h4>Som com problema</h4>
+                                    <p>Alto-falante ou microfone</p>
+                                </div>
+                            </div>
+                            <div class="symptom-option" data-symptom="wifi" onclick="toggleSymptom(this)">
+                                <div class="symptom-check"></div>
+                                <div class="symptom-icon">📶</div>
+                                <div class="symptom-text">
+                                    <h4>Wi-Fi / Sinal fraco</h4>
+                                    <p>Não conecta ou cai sempre</p>
+                                </div>
+                            </div>
+                            <div class="symptom-option" data-symptom="lento" onclick="toggleSymptom(this)">
+                                <div class="symptom-check"></div>
+                                <div class="symptom-icon">🐌</div>
+                                <div class="symptom-text">
+                                    <h4>Travando / Lento</h4>
+                                    <p>Software ou memória</p>
+                                </div>
+                            </div>
+                            <div class="symptom-option" data-symptom="superaquecendo" onclick="toggleSymptom(this)">
+                                <div class="symptom-check"></div>
+                                <div class="symptom-icon">🌡️</div>
+                                <div class="symptom-text">
+                                    <h4>Superaquecendo</h4>
+                                    <p>Esquenta muito durante uso</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Resultado -->
+                    <div class="diag-step-content" id="step3">
+                        <div class="diag-result" id="diagResult"></div>
+                    </div>
+
+                    <!-- Navigation -->
+                    <div class="diag-nav">
+                        <button class="btn btn-secondary" id="btnPrev" onclick="prevStep()" style="visibility: hidden;">← Voltar</button>
+                        <button class="btn btn-primary" id="btnNext" onclick="nextStep()">Próximo →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing" id="precos">
+        <div class="container">
+            <div class="text-center">
+                <div class="section-tag">💰 Nossos Planos</div>
+                <h2 class="section-title">Pacotes de <span>Serviço</span></h2>
+                <p class="section-subtitle center">Escolha o pacote ideal para sua necessidade. Todos incluem garantia e peças de qualidade.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card reveal">
+                    <div class="pc-icon">🔧</div>
+                    <h3>Básico</h3>
+                    <p class="pc-desc">Reparos simples e rápidos</p>
+                    <div class="pc-price">R$ 59 <small>/serviço</small></div>
+                    <ul>
+                        <li><span class="check">✓</span> Troca de película</li>
+                        <li><span class="check">✓</span> Limpeza de software</li>
+                        <li><span class="check">✓</span> Atualização do sistema</li>
+                        <li><span class="check">✓</span> Backup de dados</li>
+                        <li><span class="check">✓</span> Garantia de 3 meses</li>
+                    </ul>
+                    <a href="#contato" class="btn btn-secondary" style="width: 100%; justify-content: center;">Contratar</a>
+                </div>
+                <div class="pricing-card featured reveal">
+                    <div class="popular-badge">⭐ Mais Popular</div>
+                    <div class="pc-icon">⚡</div>
+                    <h3>Premium</h3>
+                    <p class="pc-desc">Reparos intermediários</p>
+                    <div class="pc-price">R$ 149 <small>/serviço</small></div>
+                    <ul>
+                        <li><span class="check">✓</span> Troca de tela completa</li>
+                        <li><span class="check">✓</span> Troca de bateria</li>
+                        <li><span class="check">✓</span> Reparo de conector</li>
+                        <li><span class="check">✓</span> Tudo do plano Básico</li>
+                        <li><span class="check">✓</span> Garantia de 6 meses</li>
+                    </ul>
+                    <a href="#contato" class="btn btn-primary" style="width: 100%; justify-content: center;">Contratar</a>
+                </div>
+                <div class="pricing-card reveal">
+                    <div class="pc-icon">🛡️</div>
+                    <h3>Completo</h3>
+                    <p class="pc-desc">Reparos complexos</p>
+                    <div class="pc-price">R$ 249 <small>/serviço</small></div>
+                    <ul>
+                        <li><span class="check">✓</span> Reparo de placa</li>
+                        <li><span class="check">✓</span> Recuperação de água</li>
+                        <li><span class="check">✓</span> Troca de câmera</li>
+                        <li><span class="check">✓</span> Tudo do plano Premium</li>
+                        <li><span class="check">✓</span> Garantia de 12 meses</li>
+                    </ul>
+                    <a href="#contato" class="btn btn-secondary" style="width: 100%; justify-content: center;">Contratar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="depoimentos">
+        <div class="container">
+            <div class="text-center">
+                <div class="section-tag">💬 Depoimentos</div>
+                <h2 class="section-title">O que nossos <span>clientes dizem</span></h2>
+                <p class="section-subtitle center">Mais de 15.000 aparelhos reparados com sucesso. Veja o que dizem sobre nós.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="tc-stars">★★★★★</div>
+                    <p class="tc-text">"Meu iPhone caiu na piscina e achei que tinha perdido. Levei na TechFix e em 2 horas estava funcionando perfeitamente. Incrível!"</p>
+                    <div class="tc-author">
+                        <div class="tc-avatar">MC</div>
+                        <div class="tc-author-info">
+                            <h4>Maria Clara</h4>
+                            <p>iPhone 13 Pro • Recuperado da água</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="tc-stars">★★★★★</div>
+                    <p class="tc-text">"O diagnóstico online me ajudou muito! Já fui sabendo o problema e o preço. Trocaram a tela do meu Samsung em menos de 1 hora."</p>
+                    <div class="tc-author">
+                        <div class="tc-avatar">RS</div>
+                        <div class="tc-author-info">
+                            <h4>Rafael Santos</h4>
+                            <p>Samsung Galaxy S23 • Troca de tela</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="tc-stars">★★★★★</div>
+                    <p class="tc-text">"Preço justo, atendimento excelente e meu celular ficou como novo. A bateria que não durava nada agora segura o dia inteiro!"</p>
+                    <div class="tc-author">
+                        <div class="tc-avatar">AL</div>
+                        <div class="tc-author-info">
+                            <h4>Ana Luísa</h4>
+                            <p>Xiaomi Redmi Note • Troca de bateria</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contato">
+        <div class="container">
+            <div class="text-center">
+                <div class="section-tag">📞 Contato</div>
+                <h2 class="section-title">Fale <span>conosco</span></h2>
+                <p class="section-subtitle center">Estamos prontos para atender você. Entre em contato por qualquer um dos canais abaixo.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item reveal">
+                        <div class="ci-icon">📍</div>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>Rua das Palmeiras, 1250 - Centro<br>São Paulo - SP, 01000-000</p>
+                        </div>
+                    </div>
+                    <div class="contact-item reveal">
+                        <div class="ci-icon">📱</div>
+                        <div>
+                            <h4>Telefone / WhatsApp</h4>
+                            <p>(11) 99999-9999<br>(11) 3333-3333</p>
+                        </div>
+                    </div>
+                    <div class="contact-item reveal">
+                        <div class="ci-icon">🕐</div>
+                        <div>
+                            <h4>Horário de Funcionamento</h4>
+                            <p>Seg a Sex: 9h às 19h<br>Sábado: 9h às 14h</p>
+                        </div>
+                    </div>
+                    <div class="contact-item reveal">
+                        <div class="ci-icon">📧</div>
+                        <div>
+                            <h4>E-mail</h4>
+                            <p>contato@techfix.com.br<br>suporte@techfix.com.br</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form reveal">
+                    <h3>📩 Envie uma mensagem</h3>
+                    <form id="contactForm" onsubmit="handleContactForm(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Nome</label>
+                                <input type="text" placeholder="Seu nome" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Telefone</label>
+                                <input type="tel" placeholder="(11) 99999-9999" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>E-mail</label>
+                            <input type="email" placeholder="seu@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Serviço desejado</label>
+                            <select required>
+                                <option value="">Selecione um serviço</option>
+                                <option>Troca de Tela</option>
+                                <option>Troca de Bateria</option>
+                                <option>Dano por Líquido</option>
+                                <option>Conector de Carga</option>
+                                <option>Câmera</option>
+                                <option>Software / Sistema</option>
+                                <option>Outro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Mensagem</label>
+                            <textarea placeholder="Descreva o problema do seu aparelho..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">🚀 Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">📱</div>
+                        TechFix
+                    </a>
+                    <p>Assistência técnica especializada em celulares e smartphones. Mais de 10 anos de experiência, peças originais e garantia em todos os serviços.</p>
+                    <div class="footer-social">
+                        <a href="#" title="Facebook">📘</a>
+                        <a href="#" title="Instagram">📸</a>
+                        <a href="#" title="YouTube">🎬</a>
+                        <a href="#" title="TikTok">🎵</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Serviços</h4>
+                    <ul>
+                        <li><a href="#">Troca de Tela</a></li>
+                        <li><a href="#">Troca de Bateria</a></li>
+                        <li><a href="#">Dano por Líquido</a></li>
+                        <li><a href="#">Conector de Carga</a></li>
+                        <li><a href="#">Câmera</a></li>
+                        <li><a href="#">Software</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Links Úteis</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Diagnóstico Online</a></li>
+                        <li><a href="#">Política de Garantia</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li><a href="#">(11) 99999-9999</a></li>
+                        <li><a href="#">contato@techfix.com.br</a></li>
+                        <li><a href="#">Rua das Palmeiras, 1250</a></li>
+                        <li><a href="#">São Paulo - SP</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 TechFix - Assistência Técnica em Celulares. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/5511999999999" target="_blank" class="whatsapp-float" title="Fale pelo WhatsApp">💬</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
